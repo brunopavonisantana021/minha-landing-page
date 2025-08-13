@@ -1,0 +1,208 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    background-color: #111;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    background-color: #000;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #f7941e;
+}
+
+.main-nav a {
+    margin-left: 30px;
+    font-weight: 500;
+    color: #fff;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: #f7941e;
+}
+
+.header-cta {
+    background-color: #f7941e;
+    color: #000;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s;
+}
+
+.header-cta:hover {
+    background-color: #ffa733;
+}
+
+/* Hero */
+.hero {
+    background-color: #111;
+    position: relative;
+    padding: 60px 0;
+}
+
+.hero-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    color: #f7941e;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.highlight-box {
+    background-color: #f7941e;
+    color: #000;
+    padding: 8px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.support-text {
+    margin-bottom: 25px;
+    color: #ccc;
+}
+
+.main-cta {
+    background-color: transparent;
+    border: 2px solid #f7941e;
+    padding: 12px 30px;
+    color: #f7941e;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s;
+}
+
+.main-cta:hover {
+    background-color: #f7941e;
+    color: #000;
+}
+
+/* Imagens (pode usar fundo ou substituir com <img>) */
+.background-images {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    width: 100%;
+    opacity: 0.08;
+    background: url('carro.png') no-repeat right center,
+                url('casal.png') no-repeat left center;
+    background-size: contain;
+}
+
+/* Formulário */
+.form-wrapper {
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 400px;
+    width: 100%;
+    color: #fff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.contact-form .input-group {
+    margin-bottom: 15px;
+}
+
+.contact-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #444;
+    background: #222;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.contact-form input::placeholder {
+    color: #aaa;
+}
+
+.captcha label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+.form-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #f7941e;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.form-submit:hover {
+    background-color: #ffa733;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+    }
+
+    .hero-text, .form-wrapper {
+        max-width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+}

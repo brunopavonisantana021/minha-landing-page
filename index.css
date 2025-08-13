@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(0, 0%, 0%);
+  --muted: hsl(210, 40%, 96%);
+  --muted-foreground: hsl(215.4, 16.3%, 46.9%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(0, 0%, 0%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(0, 0%, 0%);
+  --border: hsl(214.3, 31.8%, 91.4%);
+  --input: hsl(214.3, 31.8%, 91.4%);
+  --primary: hsl(23, 95%, 51%);
+  --primary-foreground: hsl(0, 0%, 0%);
+  --secondary: hsl(210, 40%, 96%);
+  --secondary-foreground: hsl(222.2, 84%, 4.9%);
+  --accent: hsl(210, 40%, 96%);
+  --accent-foreground: hsl(222.2, 84%, 4.9%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --ring: hsl(222.2, 84%, 4.9%);
+  --radius: 0.5rem;
+  
+  /* Custom properties for consortium theme */
+  --primary-orange: hsl(23, 95%, 51%);
+  --primary-orange-light: hsl(28, 100%, 58%);
+  --dark-bg: hsl(0, 0%, 6.7%);
+  --dark-card: hsl(0, 0%, 10.2%);
+  --dark-input: hsl(0, 0%, 13.3%);
+  --dark-border: hsl(0, 0%, 26.7%);
+  --text-secondary: hsl(0, 0%, 80%);
+  --text-muted: hsl(0, 0%, 66.7%);
+}
+
+.dark {
+  --background: hsl(0, 0%, 6.7%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(0, 0%, 6.7%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(0, 0%, 6.7%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(23, 95%, 51%);
+  --primary-foreground: hsl(0, 0%, 0%);
+  --secondary: hsl(240, 3.7%, 15.9%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 3.7%, 15.9%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background-color: var(--dark-bg);
+    line-height: 1.6;
+  }
+}
+
+/* Custom utility classes */
+.bg-primary-orange {
+  background-color: var(--primary-orange);
+}
+
+.bg-primary-orange-light {
+  background-color: var(--primary-orange-light);
+}
+
+.bg-dark-bg {
+  background-color: var(--dark-bg);
+}
+
+.bg-dark-card {
+  background-color: var(--dark-card);
+}
+
+.bg-dark-input {
+  background-color: var(--dark-input);
+}
+
+.border-dark-border {
+  border-color: var(--dark-border);
+}
+
+.text-primary-orange {
+  color: var(--primary-orange);
+}
+
+.text-text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-text-muted {
+  color: var(--text-muted);
+}
+
+.hover\:bg-primary-orange-light:hover {
+  background-color: var(--primary-orange-light);
+}
+
+.hover\:text-primary-orange:hover {
+  color: var(--primary-orange);
+}
+
+.focus\:border-primary-orange:focus {
+  border-color: var(--primary-orange);
+}

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consórcio Premium - Realize seus Sonhos | Sorteios Semanais</title>
+    <meta name="description" content="Consórcio Premium com sorteios semanais de até R$20.000,00. Realize o sonho da casa própria ou carro novo. Cadastre-se agora!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-orange': '#f7941e',
+                        'primary-orange-light': '#ffa733',
+                        'dark-bg': '#111111',
+                        'dark-card': '#1a1a1a',
+                        'dark-input': '#222222',
+                        'dark-border': '#444444',
+                        'text-secondary': '#cccccc',
+                        'text-muted': '#aaaaaa'
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-poppins text-white bg-dark-bg leading-relaxed">
+    
+    <!-- @COMPONENT: Header -->
+    <header class="bg-black py-5 sticky top-0 z-50">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="flex items-center justify-between">
+                <div class="logo">
+                    <a href="#" class="text-2xl font-bold text-primary-orange">
+                        ConsórcioMax
+                    </a>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="font-medium text-white hover:text-primary-orange transition-colors duration-300">Início</a>
+                    <a href="#vantagens" class="font-medium text-white hover:text-primary-orange transition-colors duration-300">Vantagens</a>
+                    <a href="#como-funciona" class="font-medium text-white hover:text-primary-orange transition-colors duration-300">Como Funciona</a>
+                    <a href="#contato" class="font-medium text-white hover:text-primary-orange transition-colors duration-300">Contato</a>
+                </nav>
+
+                <a href="#formulario" class="bg-primary-orange text-black px-6 py-3 rounded-full font-semibold hover:bg-primary-orange-light transition-colors duration-300 flex items-center gap-2">
+                    <i class="fas fa-user-plus"></i>
+                    Quero Participar
+                </a>
+
+                <!-- Mobile menu button -->
+                <button class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- @END_COMPONENT: Header -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="home" class="relative bg-dark-bg py-16 overflow-hidden">
+        <!-- Background Images -->
+        <!-- A happy couple holding keys to their new home, smiling outdoors -->
+        <div class="absolute inset-0 opacity-5">
+            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1200&h=800" alt="Happy couple with new home keys" class="absolute left-0 top-1/2 transform -translate-y-1/2 w-1/2 h-auto object-cover"/>
+        </div>
+        <!-- A sleek modern car parked in front of a contemporary house -->
+        <div class="absolute inset-0 opacity-5">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1200&h=800" alt="Modern car in front of house" class="absolute right-0 top-1/2 transform -translate-y-1/2 w-1/2 h-auto object-cover"/>
+        </div>
+
+        <div class="container mx-auto px-4 max-w-6xl relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+                
+                <!-- Hero Text -->
+                <!-- @COMPONENT: HeroText -->
+                <div class="flex-1 max-w-2xl">
+                    <div class="bg-primary-orange text-black px-6 py-2 rounded-lg inline-block font-semibold mb-6">
+                        ⭐ OPORTUNIDADE ÚNICA
+                    </div>
+                    
+                    <h1 class="text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight">
+                        Realize seus <span class="text-primary-orange">Sonhos</span> com o Consórcio Premium
+                    </h1>
+                    
+                    <p class="text-xl text-primary-orange font-semibold mb-6">
+                        Sorteios semanais de até R$ 20.000,00
+                    </p>
+                    
+                    <p class="text-text-secondary mb-8 text-lg leading-relaxed">
+                        Conquiste sua casa própria, carro novo ou realize qualquer sonho com as melhores condições do mercado. Sem juros abusivos, sem burocracia e com a segurança que você merece.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#formulario" class="bg-transparent border-2 border-primary-orange text-primary-orange px-8 py-4 rounded-full font-semibold hover:bg-primary-orange hover:text-black transition-all duration-300 text-center">
+                            Quero me Cadastrar
+                        </a>
+                        <a href="#como-funciona" class="bg-dark-card text-white px-8 py-4 rounded-full font-medium hover:bg-gray-700 transition-colors duration-300 text-center">
+                            Como Funciona
+                        </a>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: HeroText -->
+
+                <!-- Contact Form -->
+                <!-- @COMPONENT: LeadForm -->
+                <div class="w-full lg:w-auto">
+                    <div class="bg-dark-card p-8 rounded-xl shadow-2xl max-w-md w-full" id="formulario">
+                        <h3 class="text-2xl font-bold mb-6 text-center">
+                            <span class="text-primary-orange">Cadastre-se</span> Gratuitamente
+                        </h3>
+                        
+                        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="space-y-4" data-implementation="Replace YOUR_FORM_ID with actual Formspree ID">
+                            <div>
+                                <input 
+                                    type="text" 
+                                    name="nome" 
+                                    placeholder="Seu nome completo" 
+                                    required
+                                    class="w-full p-4 bg-dark-input border border-dark-border text-white rounded-lg text-base placeholder-text-muted focus:border-primary-orange focus:outline-none transition-colors duration-300"
+                                    data-bind="form.name"
+                                />
+                            </div>
+                            
+                            <div>
+                                <input 
+                                    type="email" 
+                                    name="email" 
+                                    placeholder="Seu melhor e-mail" 
+                                    required
+                                    class="w-full p-4 bg-dark-input border border-dark-border text-white rounded-lg text-base placeholder-text-muted focus:border-primary-orange focus:outline-none transition-colors duration-300"
+                                    data-bind="form.email"
+                                />
+                            </div>
+                            
+                            <div>
+                                <input 
+                                    type="tel" 
+                                    name="telefone" 
+                                    placeholder="(11) 99999-9999" 
+                                    required
+                                    class="w-full p-4 bg-dark-input border border-dark-border text-white rounded-lg text-base placeholder-text-muted focus:border-primary-orange focus:outline-none transition-colors duration-300"
+                                    data-bind="form.phone"
+                                />
+                            </div>
+                            
+                            <div>
+                                <input 
+                                    type="text" 
+                                    name="cidade" 
+                                    placeholder="Sua cidade" 
+                                    required
+                                    class="w-full p-4 bg-dark-input border border-dark-border text-white rounded-lg text-base placeholder-text-muted focus:border-primary-orange focus:outline-none transition-colors duration-300"
+                                    data-bind="form.city"
+                                />
+                            </div>
+                            
+                            <div class="captcha">
+                                <label class="block text-sm mb-2">Confirme que você não é um robô:</label>
+                                <div class="flex items-center gap-3">
+                                    <input type="checkbox" required class="w-5 h-5">
+                                    <span class="text-sm">Eu não sou um robô</span>
+                                </div>
+                            </div>
+                            
+                            <button 
+                                type="submit" 
+                                class="w-full p-4 bg-primary-orange text-black font-bold rounded-lg hover:bg-primary-orange-light transition-colors duration-300 text-lg"
+                                data-event="click:handleFormSubmit"
+                                data-implementation="Should validate form and show success/error messages"
+                            >
+                                QUERO PARTICIPAR AGORA
+                            </button>
+                        </form>
+                        
+                        <!-- Success/Error Messages -->
+                        <div id="form-messages" class="mt-4 text-center hidden">
+                            <div id="success-message" class="text-green-400 font-medium hidden">
+                                ✅ Cadastro realizado com sucesso! Entraremos em contato em breve.
+                            </div>
+                            <div id="error-message" class="text-red-400 font-medium hidden">
+                                ❌ Erro ao enviar. Tente novamente ou entre em contato conosco.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: LeadForm -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: Benefits Section -->
+    <section id="vantagens" class="py-20 bg-black">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">
+                    Por que escolher o <span class="text-primary-orange">ConsórcioMax</span>?
+                </h2>
+                <p class="text-text-secondary text-lg">Vantagens exclusivas para você realizar seus sonhos</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: benefits.map(benefit => ( -->
+                <div class="bg-dark-card p-8 rounded-xl text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-primary-orange text-4xl mb-4">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Sorteios Semanais</h3>
+                    <p class="text-text-secondary">Chances reais de ser contemplado toda semana com valores de até R$ 20.000,00</p>
+                </div>
+                
+                <div class="bg-dark-card p-8 rounded-xl text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-primary-orange text-4xl mb-4">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">100% Seguro</h3>
+                    <p class="text-text-secondary">Administrado por instituição registrada no Banco Central do Brasil</p>
+                </div>
+                
+                <div class="bg-dark-card p-8 rounded-xl text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-primary-orange text-4xl mb-4">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Sem Juros Abusivos</h3>
+                    <p class="text-text-secondary">Taxas justas e transparentes, sem surpresas no final</p>
+                </div>
+                
+                <div class="bg-dark-card p-8 rounded-xl text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-primary-orange text-4xl mb-4">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Aprovação Rápida</h3>
+                    <p class="text-text-secondary">Processo simples e rápido, sem burocracia desnecessária</p>
+                </div>
+                
+                <div class="bg-dark-card p-8 rounded-xl text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-primary-orange text-4xl mb-4">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Suporte Especializado</h3>
+                    <p class="text-text-secondary">Equipe dedicada para tirar suas dúvidas e te acompanhar</p>
+                </div>
+                
+                <div class="bg-dark-card p-8 rounded-xl text-center hover:transform hover:scale-105 transition-all duration-300">
+                    <div class="text-primary-orange text-4xl mb-4">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">App Exclusivo</h3>
+                    <p class="text-text-secondary">Gerencie seu consórcio pelo celular com total comodidade</p>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Benefits Section -->
+
+    <!-- @COMPONENT: How It Works Section -->
+    <section id="como-funciona" class="py-20 bg-dark-bg">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">
+                    Como <span class="text-primary-orange">Funciona</span>?
+                </h2>
+                <p class="text-text-secondary text-lg">3 passos simples para realizar seu sonho</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-primary-orange text-black w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                        1
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Cadastre-se</h3>
+                    <p class="text-text-secondary">Preencha o formulário com seus dados e escolha o valor do seu consórcio</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-primary-orange text-black w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                        2
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Pague as Parcelas</h3>
+                    <p class="text-text-secondary">Contribua mensalmente e concorra aos sorteios semanais automaticamente</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-primary-orange text-black w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                        3
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Seja Contemplado</h3>
+                    <p class="text-text-secondary">Receba sua carta de crédito e realize seu sonho da casa própria ou carro novo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: How It Works Section -->
+
+    <!-- @COMPONENT: CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary-orange to-primary-orange-light">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <h2 class="text-4xl font-bold text-black mb-6">
+                Não perca mais tempo!
+            </h2>
+            <p class="text-xl text-black mb-8">
+                Milhares de pessoas já realizaram seus sonhos. Seja o próximo!
+            </p>
+            <a href="#formulario" class="inline-block bg-black text-white px-12 py-4 rounded-full font-bold text-lg hover:bg-gray-800 transition-colors duration-300">
+                CADASTRAR AGORA
+            </a>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: CTA Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-black py-12">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold text-primary-orange mb-4">ConsórcioMax</div>
+                    <p class="text-text-secondary">Realizando sonhos há mais de 15 anos com segurança e transparência.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Links Úteis</h4>
+                    <ul class="space-y-2 text-text-secondary">
+                        <li><a href="#" class="hover:text-primary-orange transition-colors">Sobre Nós</a></li>
+                        <li><a href="#" class="hover:text-primary-orange transition-colors">Como Funciona</a></li>
+                        <li><a href="#" class="hover:text-primary-orange transition-colors">Vantagens</a></li>
+                        <li><a href="#" class="hover:text-primary-orange transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Contato</h4>
+                    <ul class="space-y-2 text-text-secondary">
+                        <li><i class="fas fa-phone mr-2"></i> (11) 9999-9999</li>
+                        <li><i class="fas fa-envelope mr-2"></i> contato@consorciomax.com.br</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> São Paulo, SP</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Redes Sociais</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-text-secondary hover:text-primary-orange transition-colors text-xl">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-text-secondary hover:text-primary-orange transition-colors text-xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-text-secondary hover:text-primary-orange transition-colors text-xl">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="text-text-secondary hover:text-primary-orange transition-colors text-xl">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-dark-border pt-8 mt-8 text-center text-text-secondary">
+                <p>&copy; 2024 ConsórcioMax. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <!-- @COMPONENT: WhatsApp Floating Button -->
+    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de saber mais sobre o consórcio" 
+       target="_blank" 
+       class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-colors duration-300 z-50 animate-pulse"
+       title="Fale conosco pelo WhatsApp"
+       data-implementation="Replace phone number with actual WhatsApp number">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+    <!-- @END_COMPONENT: WhatsApp Floating Button -->
+
+    <script>
+        (function() {
+            // Form handling
+            const form = document.querySelector('form');
+            const successMessage = document.getElementById('success-message');
+            const errorMessage = document.getElementById('error-message');
+            const messagesContainer = document.getElementById('form-messages');
+
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    // TODO: Implement form validation and submission logic
+                    // Show loading state, validate fields, handle response
+                    
+                    // Example validation
+                    const inputs = form.querySelectorAll('input[required]');
+                    let isValid = true;
+                    
+                    inputs.forEach(input => {
+                        if (!input.value.trim()) {
+                            isValid = false;
+                            input.classList.add('border-red-500');
+                        } else {
+                            input.classList.remove('border-red-500');
+                        }
+                    });
+                    
+                    if (!isValid) {
+                        e.preventDefault();
+                        // Show error message
+                    }
+                });
+            }
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Phone mask for Brazilian phone numbers
+            const phoneInput = document.querySelector('input[name="telefone"]');
+            if (phoneInput) {
+                phoneInput.addEventListener('input', function (e) {
+                    let value = e.target.value.replace(/\D/g, '');
+                    value = value.replace(/^(\d{2})(\d)/g, '($1) $2');
+                    value = value.replace(/(\d)(\d{4})$/, '$1-$2');
+                    e.target.value = value;
+                });
+            }
+
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('.md\\:hidden button');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    // TODO: Implement mobile menu toggle
+                    console.log('Mobile menu toggle clicked');
+                });
+            }
+        })();
+    </script>
+
+</body>
+</html>
